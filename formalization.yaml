@@ -1,0 +1,497 @@
+version: "v0.4"
+project:
+  name: Lower Shadow Spectra of Uniform Families of Fixed Size
+  description: >-
+    Characterize the sizes of lower shadows of t distinct k-sets for
+    1 ≤ t ≤ 2k. Determine the least ground set realizing all these
+    sizes, locate extra gaps when t = k + 4, and give a finite
+    recurrence for arbitrary positive family sizes.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO]
+  msc2020: [05D05, 05B40]
+sources:
+  - title: Lower Shadow Spectra of Uniform Families of Fixed Size
+    type: article
+    id: 10.5281/zenodo.25658458
+    location: https://doi.org/10.5281/zenodo.25658458
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1 and its R003 reproducibility archive.
+status:
+  scope: >-
+    All 14 groups of mathematical claims in the preprint. The snapshot
+    includes all 93 public theorems of the archive and 17 additional
+    statements for intermediate claims, examples and counts. Only the
+    separate challenge uses proof placeholders.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI ChatGPT and Codex assisted with research, proofs, witness
+        generation, computations, writing, editing and checking the Lean
+        formalization with Lean 4.37.1 and Mathlib.
+  notes: Jin Xu is the responsible maintainer.
+fidelity:
+  divergences: >-
+    Families use natural-number labels. Relabeling lemmas handle arbitrary
+    finite alphabets and bounds on the ground set. Arithmetic statements
+    often use the deficit t*k minus the shadow size. Some results use
+    several separate declarations. Computational witnesses are checked in
+    the kernel. Bibliographic priority, execution times and the behavior of
+    external programs are outside the mathematical claims.
+review:
+  status: agent-reviewed
+  notes: Internal statement and proof checks. No external peer review claimed.
+alignment:
+  namespace: Shade
+  statements:
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.tri_step
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.shadow_union
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.shadow_single_card
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.shadow_le
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.deficit_union
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.block_spec
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.part_block
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.cross_le
+      module: Solution
+      status: proved
+    - source: "§1 examples, §7"
+      lean: Shade.pair_bound_zero
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.pair_pad
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.relabel
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.Canonical.grow
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.Canonical.uniform
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.Canonical.support
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.canonical_relabel_map
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.canonical_relabel
+      module: Solution
+      status: proved
+    - source: "§1 examples, §7"
+      lean: Shade.triple_bound_zero
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.max_exists
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.deficit_le_tri
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.max_one
+      module: Solution
+      status: proved
+    - source: "§5 Lemma 6, eqs 7–8"
+      lean: Shade.H_middle
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.support_bound
+      module: Solution
+      status: proved
+    - source: "§1 examples, §7"
+      lean: Shade.triple_not_one
+      module: Solution
+      status: proved
+    - source: "§3 eq 5"
+      lean: Shade.cross_eq
+      module: Solution
+      status: proved
+    - source: "§4 Lemma 5, eq 6"
+      lean: Shade.forced
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.split_part
+      module: Solution
+      status: proved
+    - source: "§4 Lemma 5, eq 6"
+      lean: Shade.rigid
+      module: Solution
+      status: proved
+    - source: "§5 Lemma 6, eqs 7–8"
+      lean: Shade.code_bound
+      module: Solution
+      status: proved
+    - source: "§5 Lemma 6, eqs 7–8"
+      lean: Shade.stars
+      module: Solution
+      status: proved
+    - source: "§5 Lemma 6, eqs 7–8"
+      lean: Shade.walk
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.three_blocks_spec
+      module: Solution
+      status: proved
+    - source: "§3 eq 5"
+      lean: Shade.three_blocks
+      module: Solution
+      status: proved
+    - source: "§3 eq 5"
+      lean: Shade.pick_inter
+      module: Solution
+      status: proved
+    - source: "§3 eq 5"
+      lean: Shade.padding
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.Seed.realized
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.seed_square
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.in_block
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.two_seed
+      module: Solution
+      status: proved
+    - source: "§3 eq 5"
+      lean: Shade.two_blocks
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.seed_good
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2 / §3 eq 5"
+      lean: Shade.sufficient
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.low_good
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.small_good
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.small_table
+      module: Solution
+      status: proved
+    - source: "§4 Lemma 5, eq 6"
+      lean: Shade.large_good
+      module: Solution
+      status: proved
+    - source: "§1 Thm 2, §6"
+      lean: Shade.four_all
+      module: Solution
+      status: proved
+    - source: "§1 Thm 2, §6"
+      lean: Shade.four
+      module: Solution
+      status: proved
+    - source: "§1 Thm 2, §6"
+      lean: Shade.four_strict
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2 / §5 Lemma 6, eqs 7–8"
+      lean: Shade.necessary
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.full_test
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.classification
+      module: Solution
+      status: proved
+    - source: "§1 Thm 2, §6"
+      lean: Shade.gaps
+      module: Solution
+      status: proved
+    - source: "§1 examples, §7"
+      lean: Shade.top_lower
+      module: Solution
+      status: proved
+    - source: "§7 table"
+      lean: Shade.familyCheck_sound
+      module: Solution
+      status: proved
+    - source: "§7 table"
+      lean: Shade.ground_table
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.reserve_pad
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.reserve_pad_core
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.equal_color_free
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.reservoir
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.short_reservoir
+      module: Solution
+      status: proved
+    - source: "§3, §7 eq 10"
+      lean: Shade.test_seed
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.ground_upper
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.minimum_ground
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.top_two
+      module: Solution
+      status: proved
+    - source: "§1 examples, §7"
+      lean: Shade.exceptional_pairs
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.Grow.union_bound
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.extract_piece
+      module: Solution
+      status: proved
+    - source: "§8 growth"
+      lean: Shade.add_realized
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.decompose
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.recurrence
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.to_shadow
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.shadow_formula
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.shadow_recurrence
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.rank_one
+      module: Solution
+      status: proved
+    - source: "§1 examples"
+      lean: Shade.initial_columns
+      module: Solution
+      status: proved
+    - source: "§1 examples"
+      lean: Shade.gap_example
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.upper_deficit
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.pair_bound
+      module: Solution
+      status: proved
+    - source: "§1 examples"
+      lean: Shade.example_row
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.Spectrum.positive
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.recurrence_step
+      module: Solution
+      status: proved
+    - source: "§1 examples"
+      lean: Shade.example_fifteen
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.correction_intervals
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.interval_spectrum
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.canonical_deficit
+      module: Solution
+      status: proved
+    - source: "§8 Thm 7"
+      lean: Shade.canonical_step
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.from_finite
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.finite_support
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.labels_deficit
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.complete_iff_labels
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.least_labels
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.two_largest
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.one_size
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.next_bound
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.greedy
+      module: Solution
+      status: proved
+    - source: "§1 Thm 1, eqs 1–2"
+      lean: Shade.earlier_range
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.H_equal
+      module: Solution
+      status: proved
+    - source: "§2 Lemma 4, eqs 3–4"
+      lean: Shade.H_difference
+      module: Solution
+      status: proved
+    - source: "§4 Lemma 5, eq 6"
+      lean: Shade.lemma_five
+      module: Solution
+      status: proved
+    - source: "§4 Lemma 5, eq 6"
+      lean: Shade.full_remainder
+      module: Solution
+      status: proved
+    - source: "§5 Lemma 6, eqs 7–8"
+      lean: Shade.lemma_six
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.equation_nine
+      module: Solution
+      status: proved
+    - source: "§5.1–5.2 eq 9 and table"
+      lean: Shade.arithmetic_count
+      module: Solution
+      status: proved
+    - source: "§1 examples"
+      lean: Shade.displayed_gaps
+      module: Solution
+      status: proved
+    - source: "§1 examples"
+      lean: Shade.ground_example
+      module: Solution
+      status: proved
+    - source: "§1 examples, §7"
+      lean: Shade.exceptional_shadows
+      module: Solution
+      status: proved
+    - source: "§1 Thm 3, §7"
+      lean: Shade.large_rank_ground
+      module: Solution
+      status: proved
+    - source: "§7 table"
+      lean: Shade.witness_counts
+      module: Solution
+      status: proved
+    - source: "§7 table"
+      lean: Shade.demanded_spec
+      module: Solution
+      status: proved
+    - source: "§7 table"
+      lean: Shade.demanded_realized
+      module: Solution
+      status: proved
