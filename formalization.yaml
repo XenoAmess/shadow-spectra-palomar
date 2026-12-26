@@ -17,15 +17,15 @@ classification:
 sources:
   - title: Lower Shadow Spectra of Uniform Families of Fixed Size
     type: article
-    id: 10.5281/zenodo.25658458
-    location: https://doi.org/10.5281/zenodo.25658458
+    id: 10.5281/zenodo.25663476
+    location: https://doi.org/10.5281/zenodo.25663476
     relationship: formalizes
     authors: [Jin Xu]
-    note: Preprint v1 and its R003 reproducibility archive.
+    note: Preprint v2 and its reproducibility archive.
 status:
   scope: >-
     All 14 groups of mathematical claims in the preprint. The snapshot
-    includes all 93 public theorems of the archive and 17 additional
+    includes the 93 original theorems and 17 supplementary
     statements for intermediate claims, examples and counts. Only the
     separate challenge uses proof placeholders.
   sorry_count: 0

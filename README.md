@@ -1,6 +1,6 @@
 # Lower Shadow Spectra of Uniform Families of Fixed Size
 
-Lean companion to [Jin Xu, preprint v1](https://doi.org/10.5281/zenodo.25658458).
+Lean companion to [Jin Xu, preprint v2](https://doi.org/10.5281/zenodo.25663476).
 [Paper identifiers](paper-release.json) · [MIT license](LICENSE)
 
 The lower shadow of a family of distinct k-sets consists of the
@@ -17,11 +17,13 @@ with bubblewrap. For the official mechanical preflight use the pinned
 workflow in this repository with the exact main commit as input.
 
 [Solution](Solution.lean) imports [Coverage](Coverage.lean) and, through it,
-[Shadow](Shadow.lean). This proof chain has no placeholders. All 93 public
-theorems of the Zenodo archive are retained. The module headers and the
+[Shadow](Shadow.lean). This proof chain has no placeholders. All 93 original
+theorems are retained. The module headers and the
 visibility of mask functions support modular export. The 17 statements
 in Coverage make intermediate steps, displayed examples and table counts
-separate verification targets. They supplement the frozen archive.
+separate verification targets. The v2 archive includes them in
+`companion/Coverage.lean`. The paper also cites the
+[original proof snapshot](https://github.com/XenoAmess/shadow-spectra-palomar/tree/76510ff7d31f70888e46a6ae7cf87724fcabbff0).
 
 [Challenge](Challenge.lean) imports only Mathlib. It gives the definitions
 and statements with placeholder proofs for comparison against Solution.
@@ -41,7 +43,7 @@ All names below belong to the namespace `Shade`. A theorem may support
 more than one part of the paper. The deficit is t times k minus the
 shadow size. Ground sets of size n use labels from 0 through n−1.
 
-| Group | Location in v1 | Lean targets |
+| Group | Location in v2 | Lean targets |
 | --- | --- | --- |
 | S | §1 Thm 1, eqs 1–2 | `shadow_formula`, `full_test`, `classification`, `necessary`, `sufficient`, `to_shadow`, `rank_one`, `pair_bound`, `correction_intervals`, `interval_spectrum`, `from_finite`, `finite_support`, `tri_step`, `earlier_range` |
 | G | §1 Thm 2, §6 | `gaps`, `four_all`, `four_strict`, `four` |
